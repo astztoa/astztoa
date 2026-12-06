@@ -17,11 +17,10 @@ Modern leadership requires hands-on fluency with emerging technologies. I active
 ---
 
 ### 🛠️ Environment & Stack
-![macOS](https://shields.io)
-![Claude AI](https://shields.io)
-![HTML5](https://shields.io)
-![JavaScript](https://shields.io)
-![Git](https://shields.io)
+- **Platforms:** macOS · Web · Smart Displays
+- **AI & Automation:** Claude AI · GPT · Prompt Engineering
+- **Core Technologies:** HTML5 · CSS3 · JavaScript · Git
+
 
 ---
 
